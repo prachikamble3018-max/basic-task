@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Net Salary Calculator</title>
+</head>
+<body>
+
+    <h2>Net Salary Calculator</h2>
+
+    <label>Basic Salary:</label>
+    <input type="number" id="basic"><br><br>
+
+    <label>HRA:</label>
+    <input type="number" id="hra"><br><br>
+
+    <label>DA:</label>
+    <input type="number" id="da"><br><br>
+
+    <label>Deduction:</label>
+    <input type="number" id="deduction"><br><br>
+
+    <button onclick="calculateSalary()">Calculate</button>
+
+    <h3 id="result"></h3>
+
+    <script>
+        function calculateSalary() {
+            let basic = Number(document.getElementById("basic").value);
+            let hra = Number(document.getElementById("hra").value);
+            let da = Number(document.getElementById("da").value);
+            let deduction = Number(document.getElementById("deduction").value);
+
+            let grossSalary = basic + hra + da;
+            let netSalary = grossSalary - deduction;
+
+            document.getElementById("result").innerHTML =
+                "Net Salary = ₹" + netSalary;
+        }
+    </script>
+
+</body>
+</html>

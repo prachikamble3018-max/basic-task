@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simple Interest Calculator</title>
+</head>
+<body>
+    <h1>Simple Interest Calculator</h1>
+    Principle Amount:<input type="number" id="p">
+    <br><br>
+
+    Rate of Interest(%):<input type="number" id="r">
+    <br><br>
+
+    Time(Years):<input type="number" id="t">
+    <br><br>
+
+    <button onclick="CalculaterSI()">Calculater</button>
+
+    <h3 id="result"></h3>
+
+    <script>
+    function CalculaterSI(){
+        let p=document.getElementById("p").value;
+
+                let r=document.getElementById("r").value;
+
+                        let t=document.getElementById("t").value;
+                  
+                        let si=(p*r*t)/100;
+
+                        document.getElementById("result").innerHTML="Simple Interest =" + si;
+        
+    }
+
+
+    </script>
+
+</body>
+</html>
